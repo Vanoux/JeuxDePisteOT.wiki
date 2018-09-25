@@ -1,5 +1,7 @@
 Produit :
 
+    Wireframes
+    RGPD
     Entretien avec le client
     Cahier des charges et RGPG validé
     Début de la modélisation 
