@@ -1,14 +1,15 @@
 
 Produit :
 
-    Mise en place du visuel du Dashboard + début récupération des variables user
-    Affichage et position sur la carte ok 
-    Sécurisation des input et hachage des mot de passe 
+    Mise en place du visuel du Dashboard + début récupération des variables user (Vanessa)
+    Affichage et position sur la carte ok (Clément)
+    Sécurisation des input et hachage des mot de passe (Valentin)
+    Journal de bord / PPP (Vanessa)  
 
 Prévu :
 
-    Continuer le Dashboard 
-    Point d’intérêts sur la carte 
+    Continuer le Dashboard (Vanessa)
+    Point d’intérêts sur la carte (Clément)
 
 Problème : 
 
