@@ -1,18 +1,18 @@
 Produit :
 
-    Wireframes
-    RGPD
-    Entretien avec le client
-    Cahier des charges et RGPG validé
-    Début de la modélisation 
-    Journal de bord / PPP
+    Wireframes (Clément)
+    RGPD (Vanessa)
+    Entretien avec le client (Clément, Valentin)
+    Cahier des charges et RGPG validé 
+    Début de la modélisation (Clément, Valentin, Vanessa)
+    Journal de bord / PPP (Vanessa)
 
 Prévu :
 
-    Finir la modélisation
-    Diagramme de cas d'utilisation
-    Diagramme de classes
-    Script de jeux de données
+    Finir la modélisation (Clément, Valentin, Vanessa)
+    Diagramme de cas d'utilisation (Vanessa)
+    Diagramme de classes (??)
+    Script de jeux de données (Valentin, Vanessa)
 
 Problème :
 
