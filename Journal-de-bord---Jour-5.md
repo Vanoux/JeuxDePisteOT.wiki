@@ -1,6 +1,7 @@
 Produit :
 
-    Rien -> la Mélée Toulouse !
+    Rien -> la Mélée Toulouse ! (Clément, Valentin, Vanessa)
+    Journal de bord / PPP (Vanessa)
 
 Prévu :
 
@@ -9,4 +10,4 @@ Prévu :
 
 Problème :
 
-    Express (Vanessa)
+    Express / Ejs (Vanessa)
