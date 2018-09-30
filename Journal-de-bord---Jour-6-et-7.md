@@ -4,6 +4,7 @@ Produit :
     Affichage info user dans le Dashboard (Vanessa)
     Préparation d'une fenêtre Modal trigger pour modifier les infos du user (Vanessa)
     Barre d'xp fonctionnelle (Valentin)
+    Journal de bord / PPP (Vanessa)
 
 Prévu :
 
